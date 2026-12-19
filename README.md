@@ -191,6 +191,7 @@ Each voter record occupies **20 bytes** in the AT24C256 external EEPROM.
 #
 ## 👮 **Officer Authentication & Menu Flow**
 
+
 ```text
 Officer RFID Card
         |
@@ -212,6 +213,9 @@ Voters           Result Election Password
 ```
 #
 ## 🗳️ Voter Authentication & Voting Flow
+### 🗳️ **Voter Menu**
+<img width="771" height="718" alt="WhatsApp Image 2026-12-19 at 3 10 49 AM" src="https://github.com/user-attachments/assets/df9bb74f-8556-433a-ab22-28f3188a2b49" />
+
 
 ```text
 Voter RFID Card
@@ -249,7 +253,7 @@ Mark Voter as Already Voted
 
 #
 
-## **🏆 Election Results**
+### **🏆 Election Results**
 
 <img width="1053" height="720" alt="election_results-1" src="https://github.com/user-attachments/assets/2dd54d9e-e716-4e5b-90fd-45a4309ff9ae" />
 
@@ -289,5 +293,5 @@ Mark Voter as Already Voted
 
 #
 <p align="center">
-  <b>Built with ❤️ on ARM7 | LPC2148 | Embedded C</b>
+  <b>Developed using  ARM7 -LPC2148 and Embedded C</b>
 </p>
