@@ -291,7 +291,7 @@ Mark Voter as Already Voted
 **Kalluri Anjanee Durga**
 
 **Electrical and Electronics Engineering**
-- **GitHub:** github.com/durgakalluri08
+- **GitHub:** https://github.com/durgakalluri08
 
 #
 <p align="center">
