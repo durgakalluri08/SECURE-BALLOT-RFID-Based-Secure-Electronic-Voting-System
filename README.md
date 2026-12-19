@@ -19,11 +19,13 @@
 #
 ## 📌**Project Overview**
 
-**Secure Ballot** is a real-time embedded Electronic Voting Machine (EVM) designed to secure, automate, and simplify the electoral process.
+**Secure Ballot** is a real-time embedded Electronic Voting Machine (EVM) developed using the **NXP LPC2148 ARM7TDMI-S microcontroller** and Embedded C. It is designed to provide a secure, reliable, and organized electronic voting process.
 
-Built using the **NXP LPC2148 ARM7TDMI-S microcontroller**, it integrates RFID card authentication, matrix keypad-based PIN verification, I²C external EEPROM storage, RTC-based voting schedule control, and an LCD dashboard interface.
+The system integrates RFID-based voter identification, matrix keypad-based PIN verification, I²C interfaced external EEPROM for non-volatile data storage, RTC-based election schedule management, and a 20×4 LCD dashboard for system interaction and status display.
 
-The system provides separate operating modes for **Election Officers** and **Voters**, supporting voter registration, authentication, election management, and one-vote-per-voter enforcement. It also includes vote storage, real-time vote counting, tie detection, and CSV-based audit logging to maintain accurate voting records and improve transparency and reliability.
+It supports separate operating modes for **Election Officers** and **Voters**, providing features such as voter registration and management, authentication, election schedule configuration, candidate selection, and one-vote-per-voter enforcement.
+
+Additional features include vote storage, real-time vote counting, tie detection, and CSV-based audit logging to maintain voting records and improve transparency.
 #
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-19 at 3 11 48 AM" src="https://github.com/user-attachments/assets/4d50a21c-019e-4668-b943-a72cf4ba1593" />
 
