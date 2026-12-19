@@ -249,7 +249,8 @@ Mark Voter as Already Voted
 
 #
 
-### **🏆 Election Results**
+## **🏆 Election Results**
+
 <img width="1053" height="720" alt="election_results-1" src="https://github.com/user-attachments/assets/2dd54d9e-e716-4e5b-90fd-45a4309ff9ae" />
 
 
@@ -282,6 +283,7 @@ Mark Voter as Already Voted
 #
 ## 👨‍💻 Author
 **Kalluri Anjanee Durga**
+
 **Electrical and Electronics Engineering**
 - **GitHub:** github.com/durgakalluri08
 
